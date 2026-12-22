@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "beaconwalker",
+  "version": "1.0.0",
+  "name": "BeaconWalker",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.beaconwalker.BeaconWalker"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": "*", "fabric-api": "*" }
+}
